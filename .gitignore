@@ -1,16 +1,26 @@
-# Foundry
-cache/
+.DS_STORE
+/target*
+/*.sol
+CLAUDE.md
+
+# Foundry artifacts
 out/
-broadcast/
+snapshots/
 
-# Node / JS (por si agregás frontend después)
-node_modules/
+# IDEs and extensions
+.idea
+.vscode
+.claude
+.zed
+
+# NPM
 .env
-.env.example
-
-# OS
-.DS_Store
-Thumbs.db
-
-# IDE
-.vscode/
+node_modules
+dist
+bin
+_
+*.tgz
+.vercel
+.vite
+.wrangler
+*.zip
